@@ -1,0 +1,207 @@
+[
+  {
+    "label": "mdp",
+    "n_encounters": 500,
+    "advisories": 256,
+    "encounters_with_advisory": 256,
+    "nmacs": 24,
+    "baseline_nmacs": 215,
+    "resolved": 191,
+    "unresolved": 24,
+    "induced": 0,
+    "unnecessary_advisories": 41,
+    "dv_total_mps": 2.56,
+    "out_of_grid_lookups": 958,
+    "by_family": {
+      "marginal": {
+        "n": 80,
+        "advisories": 14,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "monte_carlo": {
+        "n": 200,
+        "advisories": 42,
+        "nmacs": 4,
+        "baseline_nmacs": 35
+      },
+      "must_not_alert": {
+        "n": 40,
+        "advisories": 20,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "must_resolve": {
+        "n": 180,
+        "advisories": 180,
+        "nmacs": 20,
+        "baseline_nmacs": 180
+      }
+    },
+    "group": "mdp"
+  },
+  {
+    "label": "lead 6 h",
+    "n_encounters": 500,
+    "advisories": 56,
+    "encounters_with_advisory": 56,
+    "nmacs": 204,
+    "baseline_nmacs": 215,
+    "resolved": 11,
+    "unresolved": 204,
+    "induced": 0,
+    "unnecessary_advisories": 14,
+    "dv_total_mps": 0.56,
+    "out_of_grid_lookups": 0,
+    "by_family": {
+      "marginal": {
+        "n": 80,
+        "advisories": 0,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "monte_carlo": {
+        "n": 200,
+        "advisories": 36,
+        "nmacs": 24,
+        "baseline_nmacs": 35
+      },
+      "must_not_alert": {
+        "n": 40,
+        "advisories": 0,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "must_resolve": {
+        "n": 180,
+        "advisories": 20,
+        "nmacs": 180,
+        "baseline_nmacs": 180
+      }
+    },
+    "group": "threshold rule (p > 0.001)"
+  },
+  {
+    "label": "lead 12 h",
+    "n_encounters": 500,
+    "advisories": 317,
+    "encounters_with_advisory": 317,
+    "nmacs": 128,
+    "baseline_nmacs": 215,
+    "resolved": 87,
+    "unresolved": 128,
+    "induced": 0,
+    "unnecessary_advisories": 102,
+    "dv_total_mps": 3.17,
+    "out_of_grid_lookups": 0,
+    "by_family": {
+      "marginal": {
+        "n": 80,
+        "advisories": 56,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "monte_carlo": {
+        "n": 200,
+        "advisories": 61,
+        "nmacs": 8,
+        "baseline_nmacs": 35
+      },
+      "must_not_alert": {
+        "n": 40,
+        "advisories": 20,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "must_resolve": {
+        "n": 180,
+        "advisories": 180,
+        "nmacs": 120,
+        "baseline_nmacs": 180
+      }
+    },
+    "group": "threshold rule (p > 0.001)"
+  },
+  {
+    "label": "lead 24 h",
+    "n_encounters": 500,
+    "advisories": 328,
+    "encounters_with_advisory": 328,
+    "nmacs": 2,
+    "baseline_nmacs": 215,
+    "resolved": 213,
+    "unresolved": 2,
+    "induced": 0,
+    "unnecessary_advisories": 113,
+    "dv_total_mps": 3.2800000000000002,
+    "out_of_grid_lookups": 0,
+    "by_family": {
+      "marginal": {
+        "n": 80,
+        "advisories": 60,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "monte_carlo": {
+        "n": 200,
+        "advisories": 68,
+        "nmacs": 2,
+        "baseline_nmacs": 35
+      },
+      "must_not_alert": {
+        "n": 40,
+        "advisories": 20,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "must_resolve": {
+        "n": 180,
+        "advisories": 180,
+        "nmacs": 0,
+        "baseline_nmacs": 180
+      }
+    },
+    "group": "threshold rule (p > 0.001)"
+  },
+  {
+    "label": "lead 48 h",
+    "n_encounters": 500,
+    "advisories": 366,
+    "encounters_with_advisory": 366,
+    "nmacs": 0,
+    "baseline_nmacs": 215,
+    "resolved": 215,
+    "unresolved": 0,
+    "induced": 0,
+    "unnecessary_advisories": 151,
+    "dv_total_mps": 3.66,
+    "out_of_grid_lookups": 0,
+    "by_family": {
+      "marginal": {
+        "n": 80,
+        "advisories": 67,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "monte_carlo": {
+        "n": 200,
+        "advisories": 99,
+        "nmacs": 0,
+        "baseline_nmacs": 35
+      },
+      "must_not_alert": {
+        "n": 40,
+        "advisories": 20,
+        "nmacs": 0,
+        "baseline_nmacs": 0
+      },
+      "must_resolve": {
+        "n": 180,
+        "advisories": 180,
+        "nmacs": 0,
+        "baseline_nmacs": 180
+      }
+    },
+    "group": "threshold rule (p > 0.001)"
+  }
+]
